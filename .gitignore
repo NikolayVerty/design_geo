@@ -1,0 +1,4 @@
+generated/
+.env*
+clients/
+node_modules/
